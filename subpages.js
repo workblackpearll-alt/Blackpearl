@@ -200,7 +200,13 @@ function initSubpageContact() {
         alertMsg.style.display = 'block';
       }
 
-      if (res.success) form.reset();
+      if (res.success) {
+        // Meta Pixel: enquiry sent (no personal details are passed to Meta)
+        if (typeof window.fbq === 'function') {
+          window.fbq('track', 'Lead', { content_name: 'Contact enquiry', content_category: formData.occasion || 'General' });
+        }
+        form.reset();
+      }
       if (submitBtn) {
         submitBtn.disabled = false;
         submitBtn.textContent = res.success ? 'Inquiry Sent' : 'Request Consultation';

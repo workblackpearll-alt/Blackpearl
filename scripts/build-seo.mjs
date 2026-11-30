@@ -121,6 +121,8 @@ function occasionPage(p) {
 
   return `${head({ title: p.title, description: p.description, path, image: p.image })}
 <body class="subpage-body">
+  <!-- Meta Pixel (no-JS fallback) -->
+  <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1456581486091453&ev=PageView&noscript=1"></noscript>
 
 ${header}
 
@@ -217,6 +219,8 @@ function hubPage() {
   };
   return `${head({ title, description, path, image: 'lady-alice-mumbai-night-skyline.jpg' })}
 <body class="subpage-body">
+  <!-- Meta Pixel (no-JS fallback) -->
+  <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1456581486091453&ev=PageView&noscript=1"></noscript>
 
 ${header}
 

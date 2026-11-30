@@ -133,3 +133,17 @@ if (document.readyState === 'loading') {
 } else {
   addWhatsAppButton();
 }
+
+/* Meta Pixel "Contact" event: any WhatsApp or phone link tapped on a public page.
+   One listener on the document, so it also covers links added later by scripts.
+   Capture phase, so other click handlers can't stop it. */
+document.addEventListener('click', (e) => {
+  const link = e.target.closest && e.target.closest('a[href]');
+  if (!link || typeof window.fbq !== 'function') return;
+  const href = link.getAttribute('href') || '';
+  let method = '';
+  if (/^tel:/i.test(href)) method = 'phone';
+  else if (/^https?:\/\/(wa\.me|api\.whatsapp\.com|(www\.)?whatsapp\.com)\//i.test(href)) method = 'whatsapp';
+  if (!method) return;
+  window.fbq('track', 'Contact', { content_name: method });
+}, true);
