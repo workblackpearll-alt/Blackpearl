@@ -123,6 +123,7 @@ function occasionPage(p) {
 <body class="subpage-body">
   <!-- Meta Pixel (no-JS fallback) -->
   <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1456581486091453&ev=PageView&noscript=1"></noscript>
+  <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1704068008032416&ev=PageView&noscript=1"></noscript>
 
 ${header}
 
@@ -221,6 +222,7 @@ function hubPage() {
 <body class="subpage-body">
   <!-- Meta Pixel (no-JS fallback) -->
   <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1456581486091453&ev=PageView&noscript=1"></noscript>
+  <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1704068008032416&ev=PageView&noscript=1"></noscript>
 
 ${header}
 
